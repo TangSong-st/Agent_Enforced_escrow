@@ -1,0 +1,13 @@
+node_modules/
+app/node_modules/
+dist/
+app/dist/
+.anchor/
+test-ledger/
+target/debug/
+target/release/
+target/idl/
+target/types/
+target/verifiable/
+target/sbf-solana-solana/
+target/deploy/*.so
